@@ -123,3 +123,5 @@ sdNIR_stack <- rast(sdNIR)
 names(sdNIR_stack) <- names(sdNIR)
 
 plot(sdNIR_stack)
+
+# A good band to choose for calculating the standard deviation is the NIR since it represents vegetations 
