@@ -96,3 +96,5 @@ ggplot(rn, aes(x=x, y=y)) +
   coord_fixed() +
   scale_fill_viridis(option="mako", direction=-1)
 dev.off()
+
+# Changer working directory pour le mien 
